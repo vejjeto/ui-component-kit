@@ -42,9 +42,5 @@ test("core routes, Shadcn registry, and Edge APIs respond without console or pag
   expect(healthJson.status).toBe("ok");
   expect(healthJson.service).toBe("ui-component-kit");
 
-  const docsRes = await request.get("/api/docs");
-  expect(docsRes.status()).toBe(200);
-  expect(await docsRes.text()).toContain("ForgeUI API");
-
   expect(errors).toEqual([]);
 });

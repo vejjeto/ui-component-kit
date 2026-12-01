@@ -19,7 +19,7 @@ Sistema de diseño 100% estático/edge en React 19 + Next.js 15 con 12 primitivo
   - `/docs` — Catálogo de 12 componentes + **WCAG 2.1 Contrast Checker** (`src/core/wcag.ts`).
   - `/docs/[slug]` — Props Playground en vivo, código TSX generado, contrato WAI-ARIA y comando `npx shadcn@latest add`.
   - `/r/index.json` & `/r/[slug].json` — Shadcn Registry estático.
-  - `/api/health`, `/api/openapi.json`, `/api/docs` (Scalar OpenAPI 3.1.0).
+  - `/api/health` — endpoint de estado de servicio.
 
 ## 3. Desarrollo Local (Zero DB, Zero Docker)
 ```bash
@@ -37,7 +37,7 @@ npm run test
 SKIP_ENV_VALIDATION=true npm run build
 ```
 - **Unit (`tests/unit/ui-kit.test.tsx`)**: Vitest + Testing Library + `jsdom` (navegación por teclado en `DropdownMenu` y `Tabs`, focus trap + `Escape` en `Modal`, sorting/filtering en `DataTable`, matemática WCAG 2.1, `fuzzy.ts`, `date-utils.ts`, `/api/health` y RFC 7807).
-- **E2E (`tests/e2e/smoke.spec.ts`)**: Playwright (`npm run test:e2e`) validando `/`, `/demo`, `/docs/button`, `/r/button.json`, `/api/health` y `/api/docs`.
+- **E2E (`tests/e2e/smoke.spec.ts`)**: Playwright (`npm run test:e2e`) validando `/`, `/demo`, `/docs/button`, `/r/button.json` y `/api/health`.
 
 ## 5. Shadcn Registry CLI
 Cada componente puede instalarse directamente desde `/r/<slug>.json`:
