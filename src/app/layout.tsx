@@ -9,7 +9,20 @@ import { ThemeProvider } from "@/components/theme/ThemeProvider";
 export const metadata: Metadata = {
   title: "ForgeUI — Sistema de Diseño & 12 Componentes Accesibles",
   description:
-    "Librería de componentes React 19 + Next.js 15 con tokens semánticos CSS, WAI-ARIA completo, cero FOUC, TanStack Table v8 y Shadcn Registry.",
+    "Librería de componentes React 19 + Next.js 15 con tokens semánticos CSS, WAI-ARIA completo, verificador WCAG 2.1, TanStack Table v8 y Shadcn Registry.",
+  openGraph: {
+    title: "ForgeUI — Sistema de Diseño & 12 Componentes Accesibles",
+    description:
+      "Librería de componentes React 19 + Next.js 15 con tokens semánticos CSS, WAI-ARIA completo, verificador WCAG 2.1, TanStack Table v8 y Shadcn Registry.",
+    type: "website",
+    locale: "es_ES",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ForgeUI — Sistema de Diseño & 12 Componentes Accesibles",
+    description:
+      "Librería de componentes React 19 + Next.js 15 con tokens semánticos CSS, WAI-ARIA completo, verificador WCAG 2.1, TanStack Table v8 y Shadcn Registry.",
+  },
 };
 
 const ZERO_FOUC_SCRIPT = `

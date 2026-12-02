@@ -1,7 +1,14 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  poweredByHeader: false,
   experimental: {
     reactCompiler: true,
+    optimizePackageImports: [
+      "lucide-react",
+      "@tanstack/react-table",
+      "@radix-ui/react-dialog",
+      "@radix-ui/react-slot",
+    ],
   },
   async headers() {
     return [
