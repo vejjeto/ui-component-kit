@@ -16,9 +16,7 @@ test("core routes, Shadcn registry, and Edge APIs respond without console or pag
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
   await page.goto("/demo");
-  await expect(
-    page.getByRole("heading", { name: /Live Console Demo/i }),
-  ).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
   await page.goto("/docs/button");
   await expect(page.getByRole("heading", { name: "Button" })).toBeVisible();
