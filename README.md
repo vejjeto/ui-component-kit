@@ -1,5 +1,7 @@
 # ForgeUI — `ui-component-kit`
 
+![Vista previa de UI Component Kit (ForgeUI) en modo oscuro](./docs/preview.png)
+
 Sistema de diseño 100% estático/edge en React 19 + Next.js 15 con 12 primitivos accesibles WAI-ARIA, tokens CSS sin FOUC, TanStack Table v8, verificador interactivo de contraste WCAG 2.1 y registro compatible con Shadcn (`/r/*.json`).
 
 ## Qué hace este proyecto
